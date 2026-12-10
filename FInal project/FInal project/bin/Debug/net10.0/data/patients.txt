@@ -1,0 +1,3 @@
+PatientId|Name|Gender|Age|ContactNumber
+P-001|Bert|Male|19|09691065130
+P-002|Nicoleken Cosep|Male|22|09693468972

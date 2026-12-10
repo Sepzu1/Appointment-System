@@ -1,0 +1,1 @@
+AppointmentId|PatientId|Service|Type|Date|SlotNumber|Status|ArrivalTime

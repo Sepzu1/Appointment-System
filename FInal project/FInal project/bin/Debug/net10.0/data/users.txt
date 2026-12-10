@@ -1,0 +1,5 @@
+Username|Password|Role|PatientId
+admin|admin123|Admin|
+staff|staff123|Staff|
+customer|customer123|Customer|
+Nicoleken Cosep|123|Customer|P-002
